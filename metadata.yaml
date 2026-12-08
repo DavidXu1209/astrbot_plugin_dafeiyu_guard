@@ -1,0 +1,6 @@
+name: astrbot_plugin_dafeiyu_guard
+display_name: 大肥鱼守护
+desc: 智谱余额用完时，让大肥鱼私聊提醒主人一声（12 小时最多一次）。/守护 查看，/守护 测试 发一条测试提醒。
+version: v0.1.0
+author: David Xu
+repo: https://github.com/DavidXu1209/astrbot_plugin_dafeiyu_guard

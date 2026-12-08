@@ -1,0 +1,8 @@
+{
+  "owner_qq": {"description": "主人 QQ", "type": "string", "default": ""},
+  "adapter_id": {"description": "QQ 适配器 ID", "type": "string", "default": "dafeiyu_qq"},
+  "balance_alert_enabled": {"description": "余额用完时私聊提醒主人", "type": "bool", "default": true},
+  "cooldown_hours": {"description": "两次提醒最少间隔（小时）", "type": "float", "default": 12},
+  "delay_seconds": {"description": "发现后等几秒再提醒（让她先把当前这句回完）", "type": "float", "default": 20},
+  "balance_message": {"description": "提醒内容（留空用默认）", "type": "text", "default": ""}
+}
